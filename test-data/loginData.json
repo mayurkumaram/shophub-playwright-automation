@@ -1,0 +1,32 @@
+[
+  {
+    "testName": "Valid Admin Login",
+    "email": "admin@shophub.com",
+    "password": "admin123",
+    "expected": "success"
+  },
+  {
+    "testName": "Valid User Login",
+    "email": "user@example.com",
+    "password": "user123",
+    "expected": "success"
+  },
+  {
+    "testName": "Invalid Password",
+    "email": "admin@shophub.com",
+    "password": "wrong123",
+    "expected": "error"
+  },
+  {
+    "testName": "Invalid Email",
+    "email": "wrong@mail.com",
+    "password": "admin123",
+    "expected": "error"
+  },
+  {
+    "testName": "Empty Fields",
+    "email": "",
+    "password": "",
+    "expected": "validation"
+  }
+]
